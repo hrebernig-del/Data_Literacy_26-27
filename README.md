@@ -4,7 +4,7 @@
 
 This project examines whether political stance is related to the stability of people's opinions over time. Specifically, we ask whether individuals at the far ends of the political spectrum hold more or less stable opinions than political moderates, and whether this differs between the far left and the far right. 
 
-Political stance is measured by left–right self-placement (1–11). Opinion stability is assessed through changes in attitudes on four issues (each rated 1–7): taxes and social services, climate change versus economic growth, arms deliveries to Ukraine, and immigration. We consider how often opinions change, by how much and in which direction. The analysis will begin with descriptive statistics and regression models, moving to multilevel models if needed.
+Political stance is measured by left–right self-placement (1–11). Opinion stability is assessed through changes in attitudes on four issues (each rated 1–7): taxes and social services, climate change versus economic growth, arms deliveries to Ukraine, and immigration. We consider how often opinions change, by how much and in which direction. The analysis will begin with descriptive statistics and regression models, moving to multilevel models if needed. More detalied information can be found in the PDF "Pregistration_G9". 
 
 ### About the dataset
 
